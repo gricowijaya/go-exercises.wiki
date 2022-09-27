@@ -1,11 +1,6 @@
-# Short Declaration operator
-
 example in the `short-declaration-operator/` directory
 
-The Short Declaration Variables is allowing to write code and  
-
-example 
-
+The Short Declaration Variables is allowing to write code and for example 
 
 ```go
 x := 42 // declare and assign

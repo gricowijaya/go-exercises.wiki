@@ -44,9 +44,12 @@ func main() {
 
     // get the value of the people slice value
     for _, value := range people {
-        fmt.Println(value)                                                       // print the Println of value. 
-        fmt.Fprintln(os.Stdout, value, " using the Fprintln")                    // print the value using the package os. 
-        io.WriteString(os.Stdout, " Write using the io.WriteString method")      // print the string with io.WriteString.  https://cs.opensource.google/go/go/+/go1.19.1:src/io/io.go;l=311
+        // print the Println of value.
+        fmt.Println(value)                                                        
+        // print the value using the package os. 
+        fmt.Fprintln(os.Stdout, value, " using the Fprintln")                    
+        // print the string with io.WriteString.  https://cs.opensource.google/go/go/+/go1.19.1:src/io/io.go;l=311
+        io.WriteString(os.Stdout, " Write using the io.WriteString method")
     }  
 }
 
@@ -163,6 +166,9 @@ func main() {
 
 ```
 
-From the code above we will create the file inside the json directory within a name of `file.txt`  
+From the code above we will create the file inside the json directory within a name of `file.json`  
 
+which resulting like the image belo if we do `cat ./json/file.json` 
+
+![FILE](./images/catjsonfile.png)
 

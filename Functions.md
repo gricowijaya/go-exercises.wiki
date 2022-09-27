@@ -1,5 +1,3 @@
-## Functions
-
 We Can use packages or functions which we can use to programming.
 
 The Function parameters

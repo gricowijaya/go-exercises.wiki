@@ -1,5 +1,3 @@
-# Control Flow in Go
-
 In Go Programming Language we can use the control flow to create the such loop
 
 A Loop contain a init, condition, and post. You may ask, what are those ?

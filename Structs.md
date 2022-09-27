@@ -1,5 +1,3 @@
-## Structs
-
 Struct is a data structure that consists of different Data Type 
 which can be aggrogated 
 
