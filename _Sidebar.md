@@ -1,6 +1,6 @@
 **Wiki Pages Order**
 
-** Chapter 1 ** 
+**Chapter 1** 
 
 * [Roadmap References](https://github.com/gricowijaya/go-exercises/wiki/Roadmap)
 * [Why Go?](https://github.com/gricowijaya/go-exercises/wiki/Why-Go%3F)
@@ -8,7 +8,7 @@
 * [Short Declaration Operator](https://github.com/gricowijaya/go-exercises/wiki/Short-Declaration-Operator)
 * [Control Flow](https://github.com/gricowijaya/go-exercises/wiki/Control-Flow)
 
-** Chapter 2 ** 
+**Chapter 2** 
 
 * [DSA](https://github.com/gricowijaya/go-exercises/wiki/DSA)
 * [Structs](https://github.com/gricowijaya/go-exercises/wiki/Structs)
