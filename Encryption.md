@@ -192,4 +192,6 @@ encrypted:  [36 50 97 36 49 48 36 104 56 120 67 46 53 119 120 69 51 79 53 98 90 
 You are authenticated
 ```
 
+We Can Also Use the Min Max Value that bcrypt module has been provide refer [this](https://pkg.go.dev/golang.org/x/crypto/bcrypt#pkg-constants). 
+
 TODO CREATE FOR ANOTHER ENCRYPTION TYPE
