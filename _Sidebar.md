@@ -17,3 +17,4 @@
 * [JSON](https://github.com/gricowijaya/go-exercises/wiki/JSON)
 * [I/O File](https://github.com/gricowijaya/go-exercises/wiki/File)
 * [Sorting](https://github.com/gricowijaya/go-exercises/wiki/Sorting)
+* [Encryption](https://github.com/gricowijaya/go-exercises/wiki/Encryption)
