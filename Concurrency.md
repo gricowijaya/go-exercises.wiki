@@ -485,3 +485,12 @@ func main() {
 From the output of the program above is to create the counting number but without swapping getting any race condition using the sync/atomic package. 
 
 To test the source code just go to [here](https://github.com/gricowijaya/go-exercises/tree/main/concurrency)
+
+## Practice
+
+In Addition to the main goroutine, launch two additional go routines
+    - each additional goroutine should print something out
+Use waitgroups to make use each goroutine finishes before your program exists
+
+[Solution](https://raw.githubusercontent.com/gricowijaya/go-exercises/main/practice/concurrency-practice/first.go)  
+
