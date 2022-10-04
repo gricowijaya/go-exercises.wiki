@@ -1,7 +1,7 @@
 If you have a CPU for one core only,  which is not gonna run multiple process at 
 the same time is a concept of parrarelism. Meanwhile concurrency is a design 
 pattern which will run a code will concurrent code in parralel, For more just watch 
-[Rob Pike]{https://www.youtube.com/watch?v=oV9rvDllKEgj}
+[Rob Pike](https://www.youtube.com/watch?v=oV9rvDllKEgj)
 
 ## Wait Group
 
