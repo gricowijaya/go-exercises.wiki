@@ -36,10 +36,10 @@ of [HeadCPU](https://pkg.go.dev/runtime#NumCPU) which will return a number of CP
 where the program and returning the go routines
 
 From the package of Runtime we can get the  
-    - Operating System (OS)
-    - Architechture (Arch)
-    - CPUs (CPU)
-    - Go Routines (Go)
+    1. Operating System (OS)
+    2. Architechture (Arch)
+    3. CPUs (CPU)
+    4. Go Routines (Go)
 
 Now for analysis we can learn more about the process for the routines of the 
 compiled program Let's test the package from the code below.    
@@ -499,19 +499,19 @@ Use waitgroups to make use each goroutine finishes before your program exists
 ### 2 
 
 This exercise will reinforce our understanding of method sets:
-    - create a type person struct
-    - attach a method speak to type pointer to a person 
-        - `* person`
-    - create a type human interface 
-        - to implicitly implement the interface, a human must have the speak method
-    - create func "Say Something"
-        - have it take in a human as a parameter
-        - have it call the speak method
-    - show the following in your code
-        - you Can pass type `* person` into saySomething        
-        - you Cannot pass type `person` into saySomething        
-    - here's a hint
-        - https://play.golang.org/p/FAwcQbNtMG
+    1. create a type person struct
+    2. attach a method speak to type pointer to a person 
+        2.1 `* person`
+    3. create a type human interface 
+        3.1 to implicitly implement the interface, a human must have the speak method
+    4. create func "Say Something"
+        4.1 have it take in a human as a parameter
+        4.2 have it call the speak method
+    5. show the following in your code
+        5.1 you Can pass type `* person` into saySomething        
+        5.2 you Cannot pass type `person` into saySomething        
+    6. here's a hint
+        6.1 https://play.golang.org/p/FAwcQbNtMG
 
 [Solution](https://raw.githubusercontent.com/gricowijaya/go-exercises/main/practice/concurrency-practice/second.go)  
 
@@ -519,37 +519,37 @@ This exercise will reinforce our understanding of method sets:
 ### 3 
 
 Using goroutines, create an incrementer program:
-    - have a variable to hold the incrementer value
-    - launch a bunch of goroutines  
-        - each go routines should
-            -  read the incrementer value
-                - store it in a new variable 
-            -  yield the processor with runtime.Gosched()
-            -  increment the new variable
-            -  write the value in the new variable back to incrementer variable
-    - user waitgroups to wait for all of your goroutines to finish 
-    - the above will create a race condition
-    - Prove that it is a race condition by using the -race flag
-    - here's a hint
-        - https://play.golang.org/p/FYGoflKQej
+    1. have a variable to hold the incrementer value
+    2. launch a bunch of goroutines  
+        2.1 each go routines should
+            2.1.1  read the incrementer value
+                2.1.1.1 store it in a new variable 
+            2.1.2  yield the processor with runtime.Gosched()
+            2.1.3  increment the new variable
+            2.1.4  write the value in the new variable back to incrementer variable
+    3. user waitgroups to wait for all of your goroutines to finish 
+    4. the above will create a race condition
+    5. Prove that it is a race condition by using the -race flag
+    6. here's a hint
+        6.1 https://play.golang.org/p/FYGoflKQej
 
 [Solution](https://raw.githubusercontent.com/gricowijaya/go-exercises/main/practice/concurrency-practice/third.go)  
 
 ### 4 
 
 fix the race condition before that we've created in the previous exercise by using package mutex:
-    - here's a hint
-        - https://github.com/GoesToEleven/go-programming
-        - read the documentation https://pkg.go.dev/sync
+    1. here's a hint
+        1.1 https://github.com/GoesToEleven/go-programming
+        1.2 read the documentation https://pkg.go.dev/sync
 
 [Solution](https://raw.githubusercontent.com/gricowijaya/go-exercises/main/practice/concurrency-practice/fourth.go)  
 
 ### 5 
 
 fix the race condition before that we've created in the previous exercise by using package atomic:
-    - here's a hint
-        - https://github.com/GoesToEleven/go-programming
-        - read the documentation https://pkg.go.dev/sync
+    1. here's a hint
+        1.1 https://github.com/GoesToEleven/go-programming
+        1.2 read the documentation https://pkg.go.dev/sync
 
 [Solution](https://raw.githubusercontent.com/gricowijaya/go-exercises/main/practice/concurrency-practice/fifth.go)  
 
