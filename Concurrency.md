@@ -488,9 +488,68 @@ To test the source code just go to [here](https://github.com/gricowijaya/go-exer
 
 ## Practice
 
+### 1 
+
 In Addition to the main goroutine, launch two additional go routines
     - each additional goroutine should print something out
 Use waitgroups to make use each goroutine finishes before your program exists
 
 [Solution](https://raw.githubusercontent.com/gricowijaya/go-exercises/main/practice/concurrency-practice/first.go)  
+
+### 2 
+
+This exercise will reinforce our understanding of method sets:
+    - create a type person struct
+    - attach a method speak to type pointer to a person 
+        - `* person`
+    - create a type human interface 
+        - to implicitly implement the interface, a human must have the speak method
+    - create func "Say Something"
+        - have it take in a human as a parameter
+        - have it call the speak method
+    - show the following in your code
+        - you Can pass type `* person` into saySomething        
+        - you Cannot pass type `person` into saySomething        
+    - here's a hint
+        - https://play.golang.org/p/FAwcQbNtMG
+
+[Solution](https://raw.githubusercontent.com/gricowijaya/go-exercises/main/practice/concurrency-practice/second.go)  
+
+
+### 3 
+
+Using goroutines, create an incrementer program:
+    - have a variable to hold the incrementer value
+    - launch a bunch of goroutines  
+        - each go routines should
+            -  read the incrementer value
+                - store it in a new variable 
+            -  yield the processor with runtime.Gosched()
+            -  increment the new variable
+            -  write the value in the new variable back to incrementer variable
+    - user waitgroups to wait for all of your goroutines to finish 
+    - the above will create a race condition
+    - Prove that it is a race condition by using the -race flag
+    - here's a hint
+        - https://play.golang.org/p/FYGoflKQej
+
+[Solution](https://raw.githubusercontent.com/gricowijaya/go-exercises/main/practice/concurrency-practice/third.go)  
+
+### 4 
+
+fix the race condition before that we've created in the previous exercise by using package mutex:
+    - here's a hint
+        - https://github.com/GoesToEleven/go-programming
+        - read the documentation https://pkg.go.dev/sync
+
+[Solution](https://raw.githubusercontent.com/gricowijaya/go-exercises/main/practice/concurrency-practice/fourth.go)  
+
+### 5 
+
+fix the race condition before that we've created in the previous exercise by using package atomic:
+    - here's a hint
+        - https://github.com/GoesToEleven/go-programming
+        - read the documentation https://pkg.go.dev/sync
+
+[Solution](https://raw.githubusercontent.com/gricowijaya/go-exercises/main/practice/concurrency-practice/fifth.go)  
 
