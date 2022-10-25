@@ -18,4 +18,8 @@
 * [I/O File](https://github.com/gricowijaya/go-exercises/wiki/File)
 * [Sorting](https://github.com/gricowijaya/go-exercises/wiki/Sorting)
 * [Encryption](https://github.com/gricowijaya/go-exercises/wiki/Encryption)
+
+**Chapter 3**
+
 * [Concurrency](https://github.com/gricowijaya/go-exercises/wiki/Concurrency)
+* [Error Handling](https://github.com/gricowijaya/go-exercises/wiki/Error-Handling)

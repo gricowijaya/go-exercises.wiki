@@ -550,6 +550,5 @@ fix the race condition before that we've created in the previous exercise by usi
     1. here's a hint
         1.1 https://github.com/GoesToEleven/go-programming
         1.2 read the documentation https://pkg.go.dev/sync
-
 [Solution](https://raw.githubusercontent.com/gricowijaya/go-exercises/main/practice/concurrency-practice/fifth.go)  
 
