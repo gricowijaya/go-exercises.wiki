@@ -22,4 +22,5 @@
 **Chapter 3**
 
 * [Concurrency](https://github.com/gricowijaya/go-exercises/wiki/Concurrency)
+* [Channels](https://github.com/gricowijaya/go-exercises/wiki/Channels)
 * [Error Handling](https://github.com/gricowijaya/go-exercises/wiki/Error-Handling)
