@@ -62,7 +62,7 @@ Then read the results.
 
 ## Godoc (Without the space) 
 
-Before use this command we need to install the godoc first using the `go install command`
+Before use this command we need to install the godoc first using the `go install` command
 
 To install just run this
 
