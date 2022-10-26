@@ -32,7 +32,7 @@ func Sum(a int, b int) int {
 // use the same package as the function we want to test
 package basicmath
 
-// we should impor the testing package
+// we should import the testing package
 import "testing"
 
 func TestSum(t *testing.T) { 
@@ -145,8 +145,8 @@ func TestSum(t *testing.T) {
             // If there's an error give the error 
             t.Error(
              "For ", pair.values, 
-             "expected", pair.results, 
-             "got", resultValue, 
+             "expected", pair.results,  // the value we expected
+             "got", resultValue,        // what the value is really resulting from the test.
             )
          } 
     }
@@ -155,6 +155,153 @@ func TestSum(t *testing.T) {
 
 This method of test driven development can be great if you have a complex function. There are many way to handle the error from the testing you can use `Fatal` or `fmt.Errorf` it's up to you to choice.     
 
+### Test Examples
+
+We can create an Test Examples in the Go Documentation is also good for your documentation it's preview how your function should behave when people are using your code. remember the package of `basicmath` we created earlier? we can use that for to create the test examples.    
+
+we can create a new file in the directory of `basicmath` which is we can create by creating a `Example` function. That file can be called `math_test.go`.
+
+1. Create the file
+
+`cd basicmath`
+`touch math_test.go`
+
+2. Fill the code with the below examples 
+
+```go
+package basicmath
+
+import("fmt")
+
+// create the example function
+func ExampleSum() { 
+    fmt.Println(Sum(3,4))
+    // the below Code for output should be provided for the Example output
+    // Output:  
+    // 7
+}
+```
+
+3. See the Document
+
+```bash
+godoc --http :3032
+```
+
+4. You should see the package in the basicmath is now having some examples init
+
+![examplesum](./images/examplesum.png)
+
+### Golint
+
+Go lint is to report the poor coding style, it helps you to create a clean code in the go programming. 
+
+To Install just do this 
+
+```
+go get -u github.com/golang/lint/golint
+```
+
+But don't always trust go lint sometimes it gives you false positive and false negative.
+
+### Benchmarking
+
+To measures the performance of your code. Let's try to create a benchmarking code.
+
+
+```bash
+touch main.go
+mkdir benchmarking
+```
+
+in `benchmarking/main.go`
+
+```go
+package benchmarking
+
+import "fmt"
+
+func Greet(s string) string { 
+    return fmt.Sprint("Welcome ", s);
+}
+
+```
+
+in `main.go`
+
+```go
+package main
+
+import (
+    "fmt"
+    "github.com/gricowijaya/benchmarking"
+)
+
+func main() {
+    fmt.Println(benchmarking.Greet("GeRico"))
+}
+
+```
+
+Let's run it.
+
+```bash
+go run main.go
+```
+
+Let's create the benchmarking
+
+```
+touch benchmarking/main_test.go
+```
+
+in the `benchmarking/main_test.go` 
+
+```go
+package benchmarking
+
+import (
+    "testing"
+    "fmt"
+)
+
+func TestGreet(t *testing.T) { 
+    s := Greet("James")
+       if s != "Welcome James" { 
+            t.Error("got", s, "expected", "Welcome James")
+       }
+}
+
+func ExampleGreet() { 
+    fmt.Println(Greet("James"))
+    // Output:
+    // Welcome James
+}
+
+func BenchmarkGreet(b *testing.B) { 
+    // benchmarking will run your code a lot of times that's why you should use the loop, so it'll determine how many time it runs.
+    for i:= 0; i< b.N; i++ { 
+        Greet("James")
+    }
+}
+
+```
+
+Now let's test it first.
+
+```
+go test
+```
+
+If it's fine that we can benchmark it using this command
+
+```
+go test -bench .
+```
+
+My results is just like this.
+
+![benchmarktest](./images/benchmarktest.png)
 
 
 

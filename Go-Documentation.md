@@ -209,7 +209,6 @@ Remember your code is your own documentation, but what does that mean? Clean and
 
 Let's comment the code before and do some refactoring in the `person.go` file.
 
-
 ```go 
 // This package is creating struct for person class
 //
@@ -260,7 +259,6 @@ Now click into the personstruct package in the site.
 As you can see the function we commented is putted into index and the package files there's main.go and person.go and we can see the function list. 
 
 And the first 3 lines of comment in our code is considered as an overview by godoc. 
-
 ___ 
 
 Source : https://www.youtube.com/watch?v=80VT3xexcWs
