@@ -303,5 +303,6 @@ My results is just like this.
 
 ![benchmarktest](./images/benchmarktest.png)
 
+For more info just type `go help testflag`
 
 
