@@ -103,3 +103,15 @@ Now let's test
 go test -bench -json . >> bench.json
 ```
 
+### Reviews
+
+From all the commands we do we can do this
+
+```bash
+go test
+go test -bench.
+go test -cover
+go test -coverprofiles c.out
+```
+
+
