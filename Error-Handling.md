@@ -1,7 +1,6 @@
 Understanding the Error Handling should be using the [exceptions](https://golang.org/doc/faq#exceptions)
 
-In go it is better to use the exception handling rather then using the try catch finally. 
-Using a multi return value makes it easy to return rather than multiple return syntax. The recovery mechanism is executed only part of a function state of being torn down after an error.
+In go it is better to use the exception handling rather then using the try catch finally. Using a multi return value makes it easy to return rather than multiple return syntax. The recovery mechanism is executed only part of a function state of being torn down after an error.
 
 Using the error handling in go is to create the Defer, Panic, Recover.
 

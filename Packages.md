@@ -1,15 +1,12 @@
-# Packages <a name="packages"></a>
-
 To Use the standard library you can use this link to read the documentation
 
-https://pkg.go.dev/std
+https://pkg.go.dev/std 
 
+For your information the syntax is _  means throwing null error
 
-`_` (throwing null error)
+Note that every program have `package main` and `func main()`;
 
-every program have package main and func main();
-
-for example:
+for example
 
 ```go
 package main 

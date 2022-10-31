@@ -1,11 +1,4 @@
-Channels are a higher lever order way to write a concurrent code. 
-Which we can use the differences for concurrency the better concurrent code 
-Let's review what is concurrent code. Concurrent code is a goroutines which 
-run at the same time and will proccess a function at the same time.
-
-The Control of the program is not just one thread in now we have multiple processes.
-
-Think the process just like football team which need to be coordinate and teamwork. 
+Channels are a higher lever order way to write a concurrent code.  Which we can use the differences for concurrency the better concurrent code Let's review what is concurrent code. Concurrent code is a goroutines which run at the same time and will  a function at the same time. The Control of the program is not just one thread in now we have multiple processes. Think the process just like football team which need to be coordinate and teamwork. 
 
 ## Channels Block
 
@@ -26,10 +19,7 @@ func main() {
 
 ```
 
-The code above is will sleep because the transaction cannot occur because the 
-send and receive is blocked because the func main and create a channel of int and   
-put the 42 value. To Fix it just like below by using a go routine which will 
-go concurrent. 
+The code above is will sleep because the transaction cannot occur because the send and receive is blocked because the func main and create a channel of int and  put the 42 value. To Fix it just like below by using a go routine which will go concurrent. 
 
 ```go
 package main
@@ -108,8 +98,7 @@ func main() {
 }
 ```
 
-The code above will sometimes crash the system because you'll never know the threshold
-Will it's an important concept but try to stay away from the buffered channel.
+The code above will sometimes crash the system because you'll never know the threshold Will it's an important concept but try to stay away from the buffered channel.
 
 ## Channels Documentation
 
@@ -120,8 +109,7 @@ Click this too https://go-proverbs.github.io/
 
 ## Directional Channels
 
-The before section is a bidirectional channel. Here which going to be using 
-one directional channels. To read the channel type is to read from left to right.
+The before section is a bidirectional channel. Here which going to be using one directional channels. To read the channel type is to read from left to right.
 
 ```go
 package main
@@ -166,8 +154,7 @@ func main() {
 
 ## Implementation
 
-How to implement the send and receive channels. 
-This is to learn what happening into our channels. 
+How to implement the send and receive channels.  This is to learn what happening into our channels. 
 
 
 ```go 

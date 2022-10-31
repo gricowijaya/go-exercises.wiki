@@ -80,9 +80,7 @@ func bar() {
 }
 ```
 
-If you want to create the go run using the go routine then we can start to use 
-the WaitGroup function A WaitGroup() function basically a concurrent code we 
-can try to create the concurrent code using the `go` keyword in the front of it.     
+If you want to create the go run using the go routine then we can start to use the `WaitGroup` function A `WaitGroup()` function basically a concurrent code we can try to create the concurrent code using the `go` keyword in the front of it.     
 
 For example
 
@@ -371,15 +369,14 @@ Just run the command below from the previous program.
 go run --race racecondition.go
 ```
 
-if you found the program to be returning a *race condition then we can 
-create the program using the sync.Mutex to you can check by using the Mutex. 
-RWMutex is for reading and writing.
+if you found the program to be returning a race condition then we can 
+create the program using the `sync.Mutex` to you can check by using the `Mutex.RWMutex` is for reading and writing.
 
 the output of the race codition program just like the below screenshot.
 
 ![race condition](./images/race_condition.png)
 
-To avoid that we can change the code by adding the Mutex just like this.
+To avoid that we can change the code by adding the `Mutex` just like this.
 
 ```go
 package main
