@@ -31,4 +31,5 @@
 
 **Chapter 4**
 
-* [Linked List](https://github.com/gricowijaya/go-exercises/wiki/Linked-List))
+* [Linked List](https://github.com/gricowijaya/go-exercises/wiki/Linked-List)
+* [Intro To Web Programming in Go](https://github.com/gricowijaya/go-exercises/wiki/Intro-To-Web)
