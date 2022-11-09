@@ -35,7 +35,7 @@ If it success then it should return the string of `Listening in :3333` just like
 
 After that let's open our browser to see the home directory by going to http://localhost:3333, and we should see just like the result below.
 
-![listening3333web](./images/listening3333web.png)
+![localhost3333web](./images/localhost3333web.png)
 
 and congrats now you are success by creating an hello world endpoint for intro to backend Web Programming in go.
 
